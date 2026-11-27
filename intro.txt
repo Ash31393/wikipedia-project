@@ -1,0 +1,85 @@
+# Project Introduction: Wikipedia US States, Cities, and Data Exploration
+
+## Overview
+
+
+
+This project is a full-stack, multi-language learning experience designed to broaden your skills across several modern technologies, design tools, and professional development workflows. The goal is to build a system that:
+
+- Uses a React Native app (mobile) and a React web frontend for user interaction.
+- Utilizes Figma and other design tools for UI/UX prototyping and frontend design.
+- Employs a Python backend (API server) to handle data processing and orchestration, using FastAPI and Uvicorn for rapid API development.
+- Integrates SQL for structured data storage (e.g., PostgreSQL or SQLite), with database management tools like DBeaver or TablePlus recommended for development.
+- Utilizes R for statistical analysis, data visualization, or reporting.
+- Incorporates Docker for containerization and deployment of all services, with Docker Desktop for local management.
+- Uses GitHub for version control, collaboration, and code review workflows, with plans to use GitHub Pull Requests, Issues, and Actions for CI/CD.
+- Explores VS Code and other add-ons/extensions to enhance productivity and learning (e.g., GitHub integration, Docker tools, code review, CI/CD, etc.).
+- Uses API testing tools like Postman or Insomnia for backend development and debugging.
+- Incorporates professional configuration and code quality tools (Prettier, ESLint, editorconfig, etc.) for a collaborative and maintainable codebase.
+
+## Project Flow
+1. **Wikipedia Data Collection**: 
+   - Use the Wikipedia API to get a list of all US states.
+   - For each state, retrieve all cities/towns.
+   - For each city/town, fetch the Wikipedia article and extract:
+     - The official website (if available)
+     - General information (population, area, founding date, etc.)
+   - Store this data in a SQL database.
+
+2. **Frontend**:
+   - React Native app for mobile exploration of the data.
+   - React web app for desktop browsing and visualization.
+
+3. **Backend**:
+   - Python API to serve data to the frontends, manage scraping, and handle business logic.
+
+4. **R Integration**:
+   - Use R to analyze the collected data (e.g., demographic trends, geographic visualizations, etc.).
+   - Optionally, expose R-generated reports or plots in the frontend.
+
+5. **Stretch Goals & Planned Tools**:
+   - Add authentication, user accounts, or favorites.
+   - Deploy with Docker or to a cloud provider.
+   - Add CI/CD pipelines (e.g., GitHub Actions).
+   - Integrate additional languages or frameworks as desired.
+   - Use advanced GitHub features (pull requests, code review, issues, project boards).
+   - Explore and use VS Code extensions for Docker, GitHub, code review, REST Client, Thunder Client, and Python.
+   - Use Figma and other design tools for collaborative UI/UX workflows.
+   - Set up and enforce code quality and formatting standards (Prettier, ESLint, etc.).
+   - Use Responsively App for frontend responsive design testing.
+   - Use ngrok for exposing local backend for webhook/API testing.
+   - Use Swagger Editor for OpenAPI design if needed.
+   - Use RedisInsight if Redis is added as a cache or data store.
+
+
+
+
+## Learning Objectives
+- Full-stack development (React Native, React, Python, SQL, R)
+- UI/UX design and prototyping with Figma and design tools
+- API design and data scraping (FastAPI, Uvicorn)
+- API testing and debugging (Postman, Insomnia)
+- Database modeling and querying (SQL, DBeaver, TablePlus)
+- Data analysis and visualization (R, Python)
+- Multi-language project structure and integration
+- Containerization and deployment with Docker (Docker Desktop)
+- Version control, collaboration, and code review with GitHub (PRs, Issues, Actions)
+- Using VS Code and extensions for productivity (Docker, GitHub, code review, REST Client, Thunder Client, Python)
+- Setting up and using professional code quality tools (Prettier, ESLint, editorconfig, etc.)
+- Modern development workflows (CI/CD, cloud deployment, etc.)
+- Responsive frontend design and testing (Responsively App)
+- Exposing local services for testing (ngrok)
+
+---
+
+---
+
+## Current Progress
+- Project structure and folders created for backend, frontend, mobile, and data.
+- Python 3.11 virtual environment set up in backend.
+- FastAPI and Uvicorn installed and running for backend API.
+- requirements.txt created for dependency management.
+- Planning to use Postman/Insomnia for API testing, DBeaver/TablePlus for database management, and Docker Desktop for containerization.
+- Will use GitHub for version control and code review, and VS Code extensions for productivity.
+
+**This file serves as a high-level guide, changelog, and reference for the project.**
