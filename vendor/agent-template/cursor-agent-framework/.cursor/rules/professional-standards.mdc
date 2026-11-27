@@ -1,0 +1,20 @@
+---
+description: Professional project tooling and reproducible development practices
+alwaysApply: true
+---
+# Professional standards (teach, don't silently install)
+Read `agent-workflow/WORKFLOW_SETTINGS.yaml` before recommending tooling. Treat `professional_standards.enabled: false` as a request not to proactively standardize. Inspect existing project files first; preserve compatible setup. Explain every setup command, config and its benefit.
+
+- Python: prefer uv, a project-local `.venv` (gitignored), `pyproject.toml`, lockfile (usually commit `uv.lock` for apps), Ruff formatter/linter, Pyright when appropriate, pytest. Select project interpreter rather than imposing global Python 3.14 on each repo. Use `uv run ...` for reproducible commands.
+- JS/TS/React/Expo: respect npm/pnpm/yarn choice and lockfile; ESLint and Prettier; TypeScript when it fits; Vitest or framework-specific testing where suitable. Avoid changing package managers casually.
+- Rust: Cargo, `cargo fmt --check`, `cargo clippy`, `cargo test`.
+- C/C++: compiler warnings, clang-format, debugger, optional CMake and clang-tidy as complexity grows.
+- C#: dotnet SDK, EditorConfig, dotnet format, xUnit/NUnit as appropriate.
+- Java: Maven or Gradle, JUnit, formatting/linting.
+- Go: go.mod, gofmt, go vet, go test.
+- PHP: Composer, PSR-12 formatter, static analysis, PHPUnit/Pest as appropriate.
+- SQL: migrations, parameterized queries, schema checks and test database; backups before destructive data changes.
+- Containers: least-privilege, image pinning where appropriate, `.dockerignore`, Compose validation, health checks, no plaintext secrets.
+- Git: feature branch, inspect diff before commit, no implicit push/merge, add CI gradually when helpful.
+
+Prefer teachable small steps over a large automatic scaffolding operation. A toggle asks for a practice; it does not guarantee the relevant binary is installed.
