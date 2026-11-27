@@ -1,0 +1,146 @@
+# Edit booleans here. These are agent preferences, not executable event handlers.
+# Save/push automation must be installed separately; default is manual meaningful checkpoints.
+triggers:
+  on_file_save: false
+  on_git_push: true            # desired future hook/CI trigger, not currently automatic
+  on_meaningful_change: true  # conversational checkpoint; ask main agent to run
+  on_git_commit: false
+  allow_manual_checkpoint: true
+  deduplicate_same_revision: true
+
+agents:
+  technical_writer:
+    enabled: true
+    explain_line_by_line: true
+    explain_syntax: true
+    explain_concepts: true
+  analogy_writer:
+    enabled: true
+    length: medium             # short | medium
+    use_real_world_analogies: true
+  multi_language_educator:
+    enabled: true
+  test_analyst:
+    enabled: true
+    automatically_fix_code: false
+  handoff_writer:
+    enabled: true
+  parallel_readonly_agents: true
+
+multi_language:
+  enabled: true
+  compare_syntax: true
+  compare_concepts: true
+  explain_similarities: true
+  explain_differences: true
+  include_short_code_examples: true
+  explain_language_behavior: true
+  avoid_duplicate_explanations: true
+  allow_specialist_subagents: true
+  compare_relevant_languages_only: true
+  limit_comparison_languages: false
+  max_comparison_languages: 4   # only used when limit_comparison_languages: true
+  write_separate_comparison_file: true
+  generate_complete_translations: false
+  show_comparisons_in_main_chat: false
+  compare_different_paradigms: true
+  languages:
+    rust: true
+    python: true
+    react: true
+    javascript: true
+    typescript: true
+    java: true
+    php: true
+    c: true
+    cpp: true
+    csharp: true
+    go: true
+    sql: true
+    html: false
+    css: false
+    bash: false
+    powershell: false
+    haskell: false
+    lua: false
+    gdscript: false
+    kotlin: false
+    swift: false
+    dart: false
+    ruby: false
+    r: false
+    julia: false
+    zig: false
+    assembly: false
+
+professional_standards:
+  enabled: true
+  explain_tooling: true
+  teach_professional_practices: true
+  detect_project_language: true
+  preserve_existing_tooling: true
+  enforce_consistent_formatting: true
+  use_linters: true
+  use_type_checking: true
+  encourage_unit_tests: true
+  use_editorconfig: true
+  use_dependency_lockfiles: true
+  use_gitignore: true
+  separate_dev_dependencies: true
+  prevent_secret_commits: true
+  require_approval_for_new_dependencies: true
+  require_approval_for_tooling_changes: true
+  require_approval_for_destructive_commands: true
+  explain_each_setup_command: true
+  explain_configuration_files: true
+
+python:
+  prefer_uv: true
+  use_virtual_environment: true
+  use_pyproject_toml: true
+  use_ruff: true
+  use_pyright: true
+  use_pytest: true
+javascript_typescript:
+  use_prettier: true
+  use_eslint: true
+  prefer_typescript_for_new_apps: true
+  use_vitest_when_appropriate: true
+rust:
+  use_cargo: true
+  use_rustfmt: true
+  use_clippy: true
+  use_cargo_test: true
+cpp:
+  use_clang_format: true
+  use_compiler_warnings: true
+  use_cmake_when_appropriate: true
+
+development:
+  main_agent_writes_code: true
+  user_copies_and_runs_code: true
+  brief_explanations_in_chat: true
+
+documentation:
+  update_only_changed_code: true
+  avoid_duplicate_explanations: true
+  preserve_learning_history: true
+  source_paths_and_line_numbers: true
+  require_actual_evidence: true
+  show_short_completion_summary: true
+  enable_practice_exercises: false
+  explain_unfamiliar_concepts: true
+  include_alternative_solutions: true
+
+testing:
+  run_after_meaningful_change: true  # only with user-approved commands
+  auto_fix_failed_tests: false
+
+git_workflow:
+  use_feature_branches: true
+  review_diff_before_commit: true
+  explain_commit_changes: true
+  use_pull_requests: true
+  auto_commit: false
+  auto_push: false
+  auto_merge: false

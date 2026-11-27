@@ -1,17 +1,10 @@
-from sqlalchemy import create_engine
-from sqlalchemy.orm import sessionmaker
+"""Compatibility re-export for `backend.database`."""
 
-SQLALCHEMY_DATABASE_URL = "sqlite:///./test.db"
-
-engine = create_engine(
-    SQLALCHEMY_DATABASE_URL, connect_args={"check_same_thread": False}
+from wiki_explorer.backend.database import (
+    SQLALCHEMY_DATABASE_URL,
+    SessionLocal,
+    engine,
+    get_db,
 )
-SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
-
-def get_db():
-    db = SessionLocal()
-    try:
-        yield db
-    finally:
-        db.close()
+__all__ = ["SQLALCHEMY_DATABASE_URL", "SessionLocal", "engine", "get_db"]

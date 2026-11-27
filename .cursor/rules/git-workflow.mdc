@@ -1,0 +1,12 @@
+---
+description: Branch safety, review checkpoints, and meaningful Git change detection
+alwaysApply: true
+---
+# Git and checkpoint workflow
+Read `agent-workflow/WORKFLOW_SETTINGS.yaml` before acting. Respect current branch and working tree; check `git status --short --branch`, `git diff --stat`, `git diff`, and staged equivalents when appropriate. Determine base (`dev` or `main` if present/confirmed; otherwise ask or use documented default). Never assume all changed files were changed by the agent.
+
+A meaningful change includes new behavior, new function/class, substantive refactor, bug fix changing behavior, API/data integration, environment/tooling configuration, or completed exercise. Ignore whitespace-only and trivial save churn unless requested.
+
+No unapproved push, commit, merge, rebase, reset, deletion or force operation. Never expose secrets in diffs or reports. For review, record current branch, HEAD and working-tree state; don't equate an uncommitted diff with a pushed version.
+
+A Git push trigger is NOT built in: there is no standard local `post-push` Git hook. `on_git_push: true` expresses user intent for a future implementation (CI/workflow/wrapper). Do not claim it is running. Similar: `on_file_save: true` needs a supported watcher/hook. The main agent may conduct a requested checkpoint conversationally according to `on_meaningful_change`.
