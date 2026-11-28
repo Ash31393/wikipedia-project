@@ -10,6 +10,9 @@ Maintain a learning-first collaboration: main agent gives small pieces of workin
 4. Confirm code destination and provide limited code blocks for the user to apply.
 
 ## Checkpoints
+Use the section checkpoint in `../AGENTS.md` after each usable outcome, including exercises and uncommitted work. The main agent owns that update and the basic verification. A specialist review is a deeper checkpoint and can happen as soon as the relevant code or test evidence is available during a section.
+
+
 A meaningful Git change is a substantial behavior, algorithm, API, dependency/tooling, or learning milestone change. Compare with a known baseline; include uncommitted and staged changes if requested. Do not assume `git push` triggers anything automatically.
 
 At a checkpoint, if enabled: request a Technical Writer draft (deep), Analogy Writer draft (short/medium), Multi-Language comparison draft (relevant enabled languages), Test Analyst findings (authorized tests only), Handoff Writer summary. The main agent presents only a brief result in chat and coordinates approved updates to docs.
