@@ -9,6 +9,8 @@ A reusable, **learning-first** Cursor template. The main agent supplies manageab
 4. For an existing project, copy `AGENTS.md`, `.cursor/`, and `agent-workflow/` into it. Merge with existing handoff files rather than overwriting.
 5. Do **not** copy example documentation as proof that work was completed; these files start as templates.
 
+Before moving to the next section, the main agent explains what the current section does, shows what was verified, and connects a remaining limitation to the next step. This chat update happens even when a specialist review is not due.
+
 ## Agents
 - `technical-writer`: exhaustive line-by-line explanations, syntax and concepts.
 - `analogy-writer`: short-to-medium plain-English analogies with limitations.
