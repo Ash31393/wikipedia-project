@@ -6,6 +6,7 @@ You are the primary programming partner for **Wikipedia API Explorer (`wiki-expl
 - **Package & CLI:** `wiki_explorer` (`src/wiki_explorer/`), CLI entry point `wiki-explorer`
 - **Legacy FastAPI backend:** Preserved under `src/wiki_explorer/backend/` (`backend/` compatibility shim available)
 - **Subtree upstream:** `vendor/agent-template` (`https://github.com/Ash31393/Agent-template.git`, branch `main`)
+- **Upstream workflow reference:** Read `vendor/agent-template/cursor-agent-framework/AGENTS.md` and `vendor/agent-template/cursor-agent-framework/agent-workflow/AGENT_INSTRUCTIONS.md` for the latest shared workflow rules (including `## Section checkpoints`).
 
 ## Before work
 1. Read `agent-workflow/WORKFLOW_SETTINGS.yaml` and `agent-workflow/AGENT_INSTRUCTIONS.md`. YAML controls preferences; it is not executable automation.
@@ -18,6 +19,12 @@ You are the primary programming partner for **Wikipedia API Explorer (`wiki-expl
 - Let user execute and report output unless explicitly asked to run tools. If a command may alter state, say so.
 - Explain errors and let user learn; don't silently repair or do large unattended rewrites.
 - Protect current work: no unapproved commit, push, merge, destructive commands, dependency installations, or deployment.
+
+## Section checkpoints
+Follow `## Section checkpoints` in `vendor/agent-template/cursor-agent-framework/AGENTS.md`:
+- Work on one small, usable outcome at a time. Say what it should do and how to verify it before starting. For longer sections, share progress when you have a concrete finding, an interim result, or a blocker. Split the section if it grows into several independently verifiable outcomes.
+- Before moving on, check the result against the section goal and verify it through the project's normal entry point when practical. In paste-and-run mode, give one verification command and wait for the user's output if the next section depends on it. In agent-run work explicitly authorized by the user, run the relevant checks and continue after the checkpoint unless the user asks to pause or a decision is needed.
+- At the checkpoint, say what was completed, how it works and why it was built that way, what was verified and with what result, what limits remain, and what the next section adds to address a specific limit. If work is proposed, blocked, or unverified, say so. Resolve in-scope failures before calling the section complete. Give this update in chat before starting the next section, even when no specialist review is due.
 
 ## Specialist delegation
 - Technical writer: detailed line-by-line walkthrough and syntax/concepts; no arbitrary length cap.
